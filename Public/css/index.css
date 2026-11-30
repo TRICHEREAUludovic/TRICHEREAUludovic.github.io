@@ -802,7 +802,7 @@
 }
 
 .card-title-group h3,
-.back-header h3 {
+.back-header-title {
     color: var(--text-primary);
     font-size: 1.1rem;
     font-weight: 700;

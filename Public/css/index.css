@@ -878,13 +878,15 @@
 }
 
 .project-links {
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px;
+    align-items: center;
     gap: 0.75rem;
     margin-top: 1.25rem;
 }
 
-.project-links a {
-    flex: 1;
+.project-links a,
+.project-links .btn-private {
     border: 1px solid var(--accent-primary);
     border-radius: 8px;
     padding: 0.65rem 0.75rem;
@@ -904,9 +906,46 @@
     background: rgba(163, 230, 53, 0.12);
 }
 
+.project-links a:focus-visible {
+    outline: 3px solid var(--accent-hover);
+    outline-offset: 3px;
+}
+
 .btn-live {
+    grid-column: 1;
     background: var(--accent-primary);
     color: var(--text-on-accent) !important;
+}
+
+.btn-github {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    grid-column: 2;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background: transparent;
+    color: var(--text-primary) !important;
+}
+
+.btn-private {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    grid-column: 2;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background: transparent;
+    color: var(--text-primary);
+    cursor: default;
+}
+
+.btn-github svg,
+.btn-private svg {
+    width: 22px;
+    height: 22px;
 }
 
 .filter-header-row {

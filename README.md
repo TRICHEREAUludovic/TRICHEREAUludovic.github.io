@@ -2,16 +2,18 @@
 
 ![Site statique](https://img.shields.io/badge/Site-statique-blue)
 ![Langues](https://img.shields.io/badge/Langues-FR%20%7C%20EN-green)
-![Audit](https://img.shields.io/badge/Audit-17%2F20-brightgreen)
+![Audit](https://img.shields.io/badge/Audit-17.6%2F20-brightgreen)
+![Grade estimé du site](https://img.shields.io/badge/Grade%20estim%C3%A9-B%2B-blue)
 
-Portfolio bilingue de **Ludovic Trichereau**, développeur web Full Stack. Le site présente son profil, ses compétences et ses projets à travers une interface responsive avec des démonstrations vidéo.
+Portfolio bilingue de **Ludovic Trichereau**, développeur web Full Stack. Le site présente son profil, ses compétences et ses réalisations dans une interface responsive avec des démonstrations vidéo.
 
-**🎯 Audit du site** : 14/11/2026 — score global **17/20**  
-*Cette note correspond à une évaluation qualitative, pas à une certification.*
+**🎯 Audit du site** : 01/12/2026 — score global qualitatif **17,6/20**
+
+*Le grade B+ est une estimation indicative, distincte des scores Lighthouse.*
 
 **✅ Contenu du site** :
 
-- Présentation, compétences et quatre projets
+- Présentation, compétences et réalisations
 - Versions française et anglaise
 - Formulaire de contact traité par Formspree
 - Mentions légales, politique de confidentialité et page 404
@@ -21,25 +23,25 @@ Portfolio bilingue de **Ludovic Trichereau**, développeur web Full Stack. Le si
 
 ## 🔄 Évolution depuis la V1
 
-La V2 reprend la structure du site précédent mais améliore plusieurs points essentiels :  
-styles mieux organisés, traductions séparées en JSON, identité visuelle plus cohérente, cartes projets interactives, icônes SVG intégrées et scripts dédiés pour la vérification du site.  
-Le thème clair/sombre suit désormais les préférences système, remplaçant le bouton manuel de la V1.
+La V2 reprend la structure précédente avec des styles mieux organisés, des traductions JSON, une identité visuelle plus cohérente, des cartes interactives et des scripts de validation. Le thème clair/sombre suit désormais les préférences système.
 
 ---
 
-## ⭐ Résultats de l'audit (14/11/2026)
+## ⭐ Résultats de l'audit (01/12/2026)
 
 | Axe | Résultat |
 | ----- | ---------- |
-| Accessibilité | 17/20 |
-| Expérience utilisateur | 18/20 |
-| Performance | 19,5/20 |
-| SEO | 15/20 |
-| Maintenance | 16/20 |
-| Confidentialité et pages légales | 14/20 |
-| **Score global** | **17/20** |
+| Accessibilité | 18/20 |
+| Expérience et responsive | 18/20 |
+| Performance | 19/20 |
+| SEO et découvrabilité | 18/20 |
+| Contenu et bilinguisme | 18/20 |
+| Confidentialité et pages légales | 17/20 |
+| Maintenance et qualité | 16/20 |
+| Fiabilité et compatibilité | 17/20 |
+| **Score global qualitatif** | **17,6/20** |
 
-Les rapports Lighthouse examinés indiquent 99 en performance mobile et 100 sur ordinateur. Ces mesures ont été réalisées en local et ne constituent pas une mesure de la version publiée. Les limites et recommandations sont détaillées dans le rapport d'audit.
+Les quatre rapports Lighthouse du 01/12/2026 portent sur la version publiée : performance de 100 sur ordinateur, 99 en mobile clair et 98 en mobile sombre; accessibilité, bonnes pratiques et SEO à 100 dans les quatre cas. Ces scores automatisés sont distincts de l’évaluation qualitative ci-dessus.
 
 📊 **Métriques du site actuel** :
 
@@ -50,94 +52,35 @@ Les rapports Lighthouse examinés indiquent 99 en performance mobile et 100 sur 
 | Scripts JavaScript | 3 | Interactions et gestion des langues |
 | Scripts Python | 2 | Synchronisation des statistiques et validation |
 | Traductions | 2 | Français et anglais |
-| Vidéos de démonstration | 5 | Aperçus des projets |
 
 ✅ **Validation** :
 
 - `validate-site.py` contrôle les traductions, les clés utilisées, les identifiants, les références locales et le sitemap.
-- `sync-stat-boxes.py` synchronise les compteurs de projets et d'expérience affichés dans le HTML.
+- `sync-stat-boxes.py` synchronise les statistiques affichées dans le HTML.
 - Il n'y a pas de suite de tests automatisés de l'interface.
-
----
-
-## 🌟 Points forts du projet
-
-### 🏗️ Site statique
-
-Pages HTML, styles CSS et scripts JavaScript organisés en ressources statiques, adaptés à une publication sur GitHub Pages.
-
-### 🌍 Présentation bilingue
-
-Le contenu de l'accueil et des pages légales est disponible en français et en anglais, avec des catalogues de traduction dédiés.
-
-### 🧪 Outils de validation
-
-Des scripts Python vérifient les références locales et les traductions, et évitent que les statistiques de l'accueil deviennent obsolètes.
-
-### 🎨 Projets et démonstrations
-
-Quatre réalisations sont présentées avec leurs catégories, technologies et, pour plusieurs d'entre elles, des aperçus vidéo.
-
-### ♿ Accessibilité et responsive
-
-Le site comporte des libellés accessibles, des interactions au clavier et une mise en page conçue pour les écrans mobiles. L'audit signale également des améliorations possibles, notamment pour le menu mobile et la réduction des animations.
-
-### 🔐 Formulaire et confidentialité
-
-Le formulaire de contact est transmis à Formspree. Le site mémorise le choix de langue dans le stockage local du navigateur et ne charge pas de traceur d'audience.
 
 ---
 
 ## 🧩 Problèmes rencontrés et solutions
 
-> [!WARNING]  
-> ⚠️ **Samsung Internet — mode sombre forcé**  
-> L’option *« Forcer mode sombre pour contenu Web »* recolorait le site.  
-> Sur la page 404, le gris de l’illustration disparaissait et un flash blanc apparaissait au début de l’animation.  
+> [!WARNING]
+> **Samsung Internet — mode sombre forcé**
+> L’option *« Forcer mode sombre pour contenu Web »* recolorait le site.
+> Sur la page 404, le gris de l’illustration disparaissait et un flash blanc apparaissait au début de l’animation.
 >
-> **✔️ Solution / état actuel**  
-> L’illustration est désormais servie comme **WebP animée transparente** dans `404.html` plutôt que comme SVG affiché directement.  
+> **✔️ Solution / état actuel**
+> L’illustration est désormais servie comme **WebP animée transparente** dans `404.html` plutôt que comme SVG affiché directement.
 > Le visiteur peut aussi désactiver le forçage dans Samsung Internet ; `color-scheme` seul ne l’empêche pas.
 
 ---
 
-> [!NOTE]  
-> 🧪 **CLS bureau signalé à 0,353 par PageSpeed**  
-> Ce décalage n’a pas été reproduit sur la page publiée.  
-> Des mesures avec `PerformanceObserver` entre 1280 et 1440 px ont relevé un CLS de 0 à environ 0,001.  
->
-> **✔️ Solution / état actuel**  
-> Aucun changement de mise en page n’a été appliqué sans cause reproductible.  
-> Relancer PageSpeed lorsque le quota est disponible et examiner le problème s’il réapparaît.
----
-
 ## 🛠️ Stack technique
 
-### Front-end
-
-- **HTML5**
-- **CSS3**
-- **JavaScript** sans framework
-- **WebP**, SVG et vidéos MP4 pour les ressources visuelles
-
-### Langues
-
-- Français et anglais via les fichiers JSON dans `Public/locales/`
-- Choix de langue mémorisé dans le `localStorage` du navigateur
-
-### Hébergement et contact
-
-- **GitHub Pages** pour la publication du site statique
-- **Formspree** pour le traitement du formulaire de contact
-
-### Projets présentés
-
-Les projets présentés utilisent différentes technologies, dont **Node.js**, **Express**, **PostgreSQL** et **JWT**. Ces technologies décrivent les réalisations présentées et non le mécanisme de publication de ce site statique.
-
-### Validation
-
-- **Python 3** pour les scripts de validation et de synchronisation
-- Aucun gestionnaire de paquets ni commande npm n'est requis pour le site
+- **Interface** : HTML5, CSS3 et JavaScript sans framework; images WebP/SVG et vidéos MP4.
+- **Langues** : français et anglais via JSON; la préférence est mémorisée dans le `localStorage`.
+- **Publication et contact** : GitHub Pages et Formspree.
+- **Outils** : Python 3 pour la validation et la synchronisation; aucune dépendance npm n’est requise pour le site.
+- Les technologies comme **Node.js**, **Express**, **PostgreSQL** et **JWT** concernent les réalisations présentées, pas la publication du portfolio.
 
 ---
 
@@ -153,9 +96,7 @@ TRICHEREAUludovic.github.io/
 │   ├── js/                          # Scripts du site
 │   ├── locales/                     # Traductions FR/EN
 │   └── video/                       # Démonstrations des projets
-├── conception/                      # Audit et documents de conception
 ├── scripts/                         # Outils de validation Python
-├── site perso_v1 backup/            # Sauvegarde de la version précédente
 ├── 404.html                         # Page d'erreur 404
 ├── index.html                       # Page d'accueil
 ├── mentions-legales.html            # Mentions légales

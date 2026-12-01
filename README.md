@@ -7,7 +7,7 @@
 
 Portfolio bilingue de **Ludovic Trichereau**, développeur web Full Stack. Le site présente son profil, ses compétences et ses réalisations dans une interface responsive avec des démonstrations vidéo.
 
-**🎯 Audit du site** : 01/12/2026 — score global qualitatif **17,6/20**
+**🎯 Audit qualitatif (revue assisté par l'IA)** : 01/12/2026 — score global **17,6/20**
 
 *Le grade B+ est une estimation indicative, distincte des scores Lighthouse.*
 
@@ -41,7 +41,17 @@ La V2 reprend la structure précédente avec des styles mieux organisés, des tr
 | Fiabilité et compatibilité | 17/20 |
 | **Score global qualitatif** | **17,6/20** |
 
-Les quatre rapports Lighthouse du 01/12/2026 portent sur la version publiée : performance de 100 sur ordinateur, 99 en mobile clair et 98 en mobile sombre; accessibilité, bonnes pratiques et SEO à 100 dans les quatre cas. Ces scores automatisés sont distincts de l’évaluation qualitative ci-dessus.
+## 🔦 rapports Lighthouse du 01/12/2026
+
+Les quatre rapports Lighthouse du 01/12/2026 portent sur la version publiée.  
+*Ces scores automatisés sont distincts de l’évaluation qualitative ci-dessus.*
+
+| Indicateur | Bureau ☀️ | Bureau 🌙 | Mobile ☀️ | Mobile 🌙 |
+|---|---:|---:|---:|---:|
+| Performance | 100 | 100 | 99 | 98 |
+| Accessibilité | 100 | 100 | 100 | 100 |
+| Bonnes pratiques | 100 | 100 | 100 | 100 |
+| SEO | 100 | 100 | 100 | 100 |
 
 📊 **Métriques du site actuel** :
 

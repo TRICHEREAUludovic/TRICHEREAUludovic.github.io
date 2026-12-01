@@ -158,6 +158,10 @@
     z-index: 1;
 }
 
+html.js .hero-visual:not(.is-positioned) {
+    visibility: hidden;
+}
+
 .hex-grid-svg {
     width: 100%;
     max-width: none;
@@ -197,7 +201,7 @@
 }
 
 .hero-title span {
-    color: var(--accent-primary);
+    color: var(--accent-heading);
 }
 
 .tech-stack-container {
@@ -1035,7 +1039,7 @@
 .filter-btn.active {
     border-color: var(--accent-primary);
     background: var(--bg-primary);
-    color: var(--accent-primary);
+    color: var(--accent-text);
 }
 
 .project-card.is-hidden {

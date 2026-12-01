@@ -359,6 +359,7 @@ function updateHeroVisualBounds() {
     heroVisual.style.removeProperty("top");
     heroVisual.style.removeProperty("bottom");
     heroVisual.style.removeProperty("height");
+    heroVisual.classList.add("is-positioned");
     updateLogoPosition(true);
     return;
   }
@@ -370,6 +371,7 @@ function updateHeroVisualBounds() {
   heroVisual.style.top = `${subtitleTop - heroTop}px`;
   heroVisual.style.bottom = "auto";
   heroVisual.style.height = `${editorBottom - subtitleTop}px`;
+  heroVisual.classList.add("is-positioned");
   updateLogoPosition(true);
 }
 

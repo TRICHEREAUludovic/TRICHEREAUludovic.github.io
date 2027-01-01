@@ -108,7 +108,9 @@ def validate() -> list[str]:
             if parsed.scheme or parsed.netloc:
                 continue
 
-            target_path = (page_path.parent / unquote(parsed.path)).resolve()
+            reference_path = unquote(parsed.path)
+            reference_base = ROOT if reference_path.startswith("/") else page_path.parent
+            target_path = (reference_base / reference_path.lstrip("/")).resolve()
             if parsed.path and not target_path.is_file():
                 errors.append(f"{page_name}: ressource locale introuvable : {reference}")
                 continue

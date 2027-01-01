@@ -2,14 +2,15 @@
 
 ![Site statique](https://img.shields.io/badge/Site-statique-blue)
 ![Langues](https://img.shields.io/badge/Langues-FR%20%7C%20EN-green)
-![Audit](https://img.shields.io/badge/Audit-17.6%2F20-brightgreen)
+![Audit qualitatif](https://img.shields.io/badge/Audit%20qualitatif-17.6%2F20-brightgreen)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-100%25-brightgreen)
 ![Grade estimé du site](https://img.shields.io/badge/Grade%20estim%C3%A9-B%2B-blue)
 
 Portfolio bilingue de **Ludovic Trichereau**, développeur web Full Stack. Le site présente son profil, ses compétences et ses réalisations dans une interface responsive avec des démonstrations vidéo.
 
-**🎯 Audit qualitatif (revue assisté par l'IA)** : 01/12/2026 — score global **17,6/20**
+**🎯 Audit qualitatif (revue assisté par l'IA)** : 01/01/2027 — score global **17,6/20**
 
-*Le grade B+ est une estimation indicative, distincte des scores Lighthouse.*
+*Le grade B+ est une estimation indicative. Le score qualitatif est distinct des résultats Lighthouse.*
 
 **✅ Contenu du site** :
 
@@ -17,6 +18,7 @@ Portfolio bilingue de **Ludovic Trichereau**, développeur web Full Stack. Le si
 - Versions française et anglaise
 - Formulaire de contact traité par Formspree
 - Mentions légales, politique de confidentialité et page 404
+- Politique CSP déclarée sur les quatre pages HTML
 - Site statique publié avec GitHub Pages
 
 ---
@@ -27,7 +29,7 @@ La V2 reprend la structure précédente avec des styles mieux organisés, des tr
 
 ---
 
-## ⭐ Résultats de l'audit (01/12/2026)
+## ⭐ Résultats de l'audit qualitatif (01/01/2027)
 
 | Axe | Résultat |
 | ----- | ---------- |
@@ -41,32 +43,52 @@ La V2 reprend la structure précédente avec des styles mieux organisés, des tr
 | Fiabilité et compatibilité | 17/20 |
 | **Score global qualitatif** | **17,6/20** |
 
-## 🔦 rapports Lighthouse du 01/12/2026
+## 🔦 Résultats Lighthouse du 01/01/2027
 
-Les quatre rapports Lighthouse du 01/12/2026 portent sur la version publiée.  
-*Ces scores automatisés sont distincts de l’évaluation qualitative ci-dessus.*
+Les quatre rapports Lighthouse **13.6.0** ont été exécutés sur le site publié : <https://trichereauludovic.github.io/>. Leur URL demandée et leur URL finale sont toutes deux l’URL publique, pas une adresse localhost.
+
+*Ces scores automatisés sont distincts des notes qualitatives ci-dessus.*
 
 | Indicateur | Bureau ☀️ | Bureau 🌙 | Mobile ☀️ | Mobile 🌙 |
 |---|---:|---:|---:|---:|
-| Performance | 100 | 100 | 99 | 98 |
+| Performance | 100 | 100 | 100 | 100 |
 | Accessibilité | 100 | 100 | 100 | 100 |
 | Bonnes pratiques | 100 | 100 | 100 | 100 |
 | SEO | 100 | 100 | 100 | 100 |
+| Navigation agentique | 100 | 100 | 100 | 100 |
+
+**Métriques de laboratoire observées** :
+
+| Métrique | Bureau ☀️ | Bureau 🌙 | Mobile ☀️ | Mobile 🌙 |
+|---|---:|---:|---:|---:|
+| First Contentful Paint (FCP) | 0,3 s | 0,3 s | 1,1 s | 1,0 s |
+| Largest Contentful Paint (LCP) | 0,3 s | 0,3 s | 1,1 s | 1,0 s |
+| Total Blocking Time (TBT) | 0 ms | 0 ms | 70 ms | 30 ms |
+| Cumulative Layout Shift (CLS) | 0,034 | 0,017 | 0,019 | 0,019 |
+
+**Diagnostics à suivre** :
+
+- Les audits signalent environ **147–153 Kio d’économies potentielles** sur la livraison des images, surtout des images d’aperçu de projets.
+- Le cache des images est annoncé pour **10 minutes** ; Lighthouse estime **219–228 Kio** d’économies potentielles en améliorant cette durée. Les en-têtes de cache de GitHub Pages ne se règlent pas depuis les fichiers du dépôt.
+- Les feuilles CSS locales sont signalées comme bloquant le rendu, mais les quatre catégories de score restent à 100 et le FCP/LCP sont de 0,3 s sur bureau et d’au plus 1,1 s sur mobile.
+- L’audit « JavaScript inutilisé » estime 71 Kio, mais les seules ressources listées proviennent de `chrome-extension://` (extension du navigateur), pas du site ; ce résultat n’indique donc pas du JavaScript inutilisé livré par le portfolio.
+- Un ajustement forcé de mise en page est signalé dans le rapport bureau sombre, sans dégradation du score Performance (100).
 
 📊 **Métriques du site actuel** :
 
 | Type | Fichiers | Détails |
 | ------ | ---------- | --------- |
 | Pages HTML | 4 | Accueil, pages légales et page 404 |
-| Styles CSS | 5 | Styles partagés et styles de page |
-| Scripts JavaScript | 3 | Interactions et gestion des langues |
+| Styles CSS | 6 | Styles partagés et styles de page |
+| Scripts JavaScript | 5 | Interactions, langues et initialisation |
 | Scripts Python | 2 | Synchronisation des statistiques et validation |
 | Traductions | 2 | Français et anglais |
 
 ✅ **Validation** :
 
-- `validate-site.py` contrôle les traductions, les clés utilisées, les identifiants, les références locales et le sitemap.
+- `validate-site.py` contrôle les traductions, les clés utilisées, les identifiants, les références locales (y compris les chemins depuis la racine du site) et le sitemap.
 - `sync-stat-boxes.py` synchronise les statistiques affichées dans le HTML.
+- Les deux contrôles passent actuellement.
 - Il n'y a pas de suite de tests automatisés de l'interface.
 
 ---

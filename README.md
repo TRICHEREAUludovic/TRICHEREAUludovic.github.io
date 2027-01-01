@@ -6,7 +6,7 @@
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-100%25-brightgreen)
 ![Grade estimé du site](https://img.shields.io/badge/Grade%20estim%C3%A9-B%2B-blue)
 
-Portfolio bilingue de **Ludovic Trichereau**, développeur web Full Stack. Le site présente son profil, ses compétences et ses réalisations dans une interface responsive avec des démonstrations vidéo.
+Portfolio bilingue de **Ludovic Trichereau**, développeur web Full Stack. Le site présente mon profil, mes compétences et mes réalisations dans une interface responsive avec des démonstrations vidéo.
 
 **🎯 Audit qualitatif (revue assisté par l'IA)** : 01/01/2027 — score global **17,6/20**
 

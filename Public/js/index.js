@@ -290,6 +290,10 @@ function toggleMenu() {
   }
 }
 burgerBtn.addEventListener("click", toggleMenu);
+// Rollback reference: these links previously used onclick="toggleMenu()".
+mobileOverlay.querySelectorAll("a[href]").forEach((link) => {
+  link.addEventListener("click", toggleMenu);
+});
 document.addEventListener("keydown", (event) => {
   if (mobileOverlay.classList.contains("open") && event.key === "Escape") {
     event.stopImmediatePropagation();

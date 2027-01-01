@@ -1,0 +1,70 @@
+/* --- ÉCRAN DE CHARGEMENT NOUVEL AN --- */
+#ny-loader {
+  position: fixed;
+  inset: 0;
+  background: var(--bg-primary); /* Couleur de fond */
+  color: var(--text-primary);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  font-family: system-ui, -apple-system, sans-serif;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+#ny-loader.is-visible {
+  display: flex;
+}
+#ny-loader.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+.ny-content {
+  text-align: center;
+}
+.ny-sub {
+  font-size: 1rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--accent-primary); /* Couleur de l'année qui change */
+  margin-bottom: 0.5rem;
+  opacity: 0;
+  animation: nyFadeIn 0.6s ease forwards 0.2s;
+}
+.ny-year {
+  display: inline-flex;
+  font-size: clamp(4rem, 12vw, 8rem);
+  font-weight: 800;
+  line-height: 1;
+}
+.ny-digit-wrapper {
+  position: relative;
+  display: inline-block;
+  height: 1em;
+  overflow: hidden;
+}
+.ny-digit {
+  display: block;
+  transition: transform 0.8s cubic-bezier(0.76, 0, 0.24, 1);
+}
+.ny-digit.new {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  color: var(--accent-primary);
+}
+/* Déclenchement du défilement vertical */
+#ny-loader.switch .ny-digit.old,
+#ny-loader.switch .ny-digit.new {
+  transform: translateY(-100%);
+}
+@keyframes nyFadeIn {
+  to { opacity: 1; }
+}
+/* Accessibilité : désactive les mouvements si l'utilisateur l'a configuré */
+@media (prefers-reduced-motion: reduce) {
+#ny-loader, .ny-sub, .ny-digit {
+transition: none !important;
+animation: none !important;
+}
+.ny-sub { opacity: 1; }
+}

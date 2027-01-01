@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; style-src-attr 'none'; img-src 'self'; media-src 'self'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-src 'none'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="7HDbnNib8J6FE2v1imIEi3JKPAEJ8qU5yni_LvlMOXw" />
     <meta name="description" content="Portfolio de Ludovic Trichereau, développeur web Full Stack JavaScript, Node.js et PostgreSQL. Découvrez ses projets et compétences." data-i18n-content="meta.index.description">
@@ -57,17 +58,32 @@
     
     <!-- Précharger le logo visible dès l'arrivée sur la page -->
     <link rel="preload" as="image" href="./Public/img/logo-128.webp">
-    <script>document.documentElement.classList.add("js");</script>
+    <script src="./Public/js/inline-init.js"></script>
     <!-- Stylesheets: charger normalement pour que les styles s'appliquent immédiatement -->
     <link rel="stylesheet" href="./Public/css/reset.css">
     <link rel="stylesheet" href="./Public/css/common.css">
+    <link rel="stylesheet" href="./Public/css/new-year.css">
     <link rel="stylesheet" href="./Public/css/index.css">
     <script src="./Public/js/i18n.js" defer></script>
+    <script src="./Public/js/new-year.js" defer></script>
     <script src="./Public/js/index.js" defer></script>
     <title data-i18n="meta.index.title">Ludovic.T — Développeur Full Stack</title>
 </head>
 <body>
- 
+   <!-- BLOC ANIMATION NOUVEL AN (masqué par défaut et ignoré par les liseuses) -->
+    <div id="ny-loader" aria-hidden="true">
+        <div class="ny-content">
+            <p class="ny-sub" data-i18n="new_year_greeting">Bonne année</p>
+            <div class="ny-year">
+                <span id="ny-prefix"></span>
+                <div class="ny-digit-wrapper">
+                    <span class="ny-digit old" id="ny-old-digit"></span>
+                    <span class="ny-digit new" id="ny-new-digit"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <a id="flying-logo" class="animated-logo-container" href="./index.html" data-i18n-aria="nav.home">
         <img class="logo-image" src="./Public/img/logo-128.webp" width="128" height="127" alt="Logo de Ludovic Trichereau" data-i18n-alt="meta.logo.alt">
     </a>
@@ -100,10 +116,10 @@
 
     <nav class="mobile-nav-overlay" id="mobile-overlay" aria-label="Navigation mobile" data-i18n-aria="nav.mobile" aria-hidden="true" inert>
         <ul>
-            <li><a href="#competences" onclick="toggleMenu()" data-i18n="nav.skills">Compétences</a></li>
-            <li><a href="#projets" onclick="toggleMenu()" data-i18n="nav.projects">Projets</a></li>
-            <li><a href="#profil" onclick="toggleMenu()" data-i18n="nav.profile">Profil</a></li>
-            <li><a href="#contact" onclick="toggleMenu()" data-i18n="nav.contact">Contact</a></li>
+            <li><a href="#competences" data-i18n="nav.skills">Compétences</a></li>
+            <li><a href="#projets" data-i18n="nav.projects">Projets</a></li>
+            <li><a href="#profil" data-i18n="nav.profile">Profil</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
         </ul>
     </nav>
 
@@ -167,7 +183,7 @@
 
                 <div class="stats-wireframe">
                     <div class="stat-box glow">
-                        <span id="experience-counter" class="stat-number" data-start-year="2025">1+</span>
+                        <span id="experience-counter" class="stat-number" data-start-year="2025">2+</span>
                         <span class="stat-label" data-i18n="stats.experience">Expérience</span>
                         <svg class="glow-container" aria-hidden="true" focusable="false">
                             <rect pathLength="100" stroke-linecap="round" class="glow-blur"></rect>
@@ -1402,6 +1418,5 @@
 
     </div>
   </footer>
-
 </body>
 </html>
